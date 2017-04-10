@@ -23,6 +23,14 @@ If you at any rate know some explanation or better a valid source, please post i
 Starting "index.html" in a web browser should show a content as seen below. 
 ![ERROR: Missing Picture](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/blob/master/wiki_images/Figure1.jpg?raw=true)
 
+There are three sections in the picture.
+
+**1.** Section "Addition" allows to calculate the sum of two numbers.
+
+**2.** Section "Concatenating strings" allows to concatenate two strings to one.
+
+**3.** Section "Pitfall examples" shows some examples which can produce results that should be avoided.
+
 
 The results could be displayed as shown in the picture below. 
 
