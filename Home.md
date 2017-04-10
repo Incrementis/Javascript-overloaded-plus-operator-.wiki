@@ -20,7 +20,14 @@ If you at any rate know some explanation or better a valid source, please post i
 
 
 ## Content
+Starting "index.html" in a web browser should show a content as seen below. 
+![ERROR: Missing Picture](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/blob/master/wiki_images/Figure1.jpg?raw=true)
 
 
+The results could be displayed as shown in the picture below. 
 
-## Pitfalls
+![ERROR: Missing picture!](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/blob/master/wiki_images/Figure2.jpg?raw=true)
+
+
+The colored areas are just for a better readability in the wiki and are not part of the content.
+To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
