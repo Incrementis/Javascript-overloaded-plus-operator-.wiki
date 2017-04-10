@@ -8,7 +8,7 @@ With the help of an example this will be now explained:
 
 _**1.**_ A text box in HTML is generated as follows
 
-`<input type = "text" id = "txt_one">`
+`<input type = "text" id = "bit">`
 
 _**2.**_ The value from the text box is fetched and converted as follows
 
