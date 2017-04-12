@@ -1,6 +1,6 @@
 # Welcome to the Javascript-overloaded-plus-operator- wiki!
 
-In Javascript the operator "**+**" allows not only to add "**number**" values but also to concatenate two or more _**strings**_.
+In Javascript the operator "**+**" allows not only to sum "**number**" values but also to concatenate two or more _**strings**_.
 
 The operator has another interesting feature which permits turning a _**string**_ into a "**number**". 
 
