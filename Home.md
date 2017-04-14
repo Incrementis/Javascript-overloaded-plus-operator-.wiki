@@ -20,16 +20,16 @@ If you at any rate know some explanation or better a valid source, please post i
 
 
 ## Content
-Starting "index.html" in a web browser should show a content as seen below. 
+Starting "**index.html**" in a web browser should show a content as seen below. 
 ![ERROR: Missing Picture](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/blob/master/wiki_images/Figure1.jpg?raw=true)
 
 There are three sections in the picture.
 
-**1.** Section "Addition" allows to calculate the sum of two numbers.
+**1.** Section "**Addition**" allows to calculate the sum of two numbers.
 
-**2.** Section "Concatenating strings" allows to concatenate two strings to one.
+**2.** Section "**Concatenating strings**" allows to concatenate two strings to one.
 
-**3.** Section "Pitfall examples" shows some examples which can produce results that should be avoided.
+**3.** Section "**Pitfall examples**" shows some examples which can produce results that should be avoided.
 
 
 The results could be displayed as shown in the picture below. 
@@ -38,4 +38,4 @@ The results could be displayed as shown in the picture below.
 
 
 The colored areas are just for a better readability in the wiki and are not part of the content.
-To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
