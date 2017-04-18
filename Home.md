@@ -15,7 +15,7 @@ _**1.**_ A text box in HTML is generated as follows
 _**2.**_ The value from the text box is fetched and converted as follows
 
 ```javascript
-+document.getElementById("bit").value;
++document.getElementById('bit').value;
 ```
 
 There is an issue here which is the lack of knowledge from my side, how the converting property is working!
