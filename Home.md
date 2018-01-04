@@ -2,6 +2,9 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-floating-point-overview-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/wiki)
 ***
 
 In Javascript the operator "**+**" allows not only to sum "**number**" values but also to concatenate two or more _**strings**_.
