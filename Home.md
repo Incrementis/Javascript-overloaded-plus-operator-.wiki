@@ -30,7 +30,7 @@ _**2.**_ The value from the text box is fetched and converted as follows
 There is an issue here which is the lack of knowledge from my side, how the converting property is working!
 If you at any rate know some explanation or better a valid source, please post it under the section [Issues](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/issues/1) in this github project!Thank you very much!
 
-🥇 _**The ISSUE has been solved!**_ by [dotnetCarpenter](https://github.com/dotnetCarpenter)
+🥇 _**The ISSUE has been solved**_ by [dotnetCarpenter](https://github.com/dotnetCarpenter)
 
 
 ## Content
